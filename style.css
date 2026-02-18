@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+
+    /* Multi gradient background */
+    background: linear-gradient(
+        135deg,
+        #ff512f,
+        #dd2476,
+        #24c6dc,
+        #514a9d
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 12s infinite;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0%;}
+    50% {background-position: 100%;}
+    100% {background-position: 0%;}
+}
+
+.container {
+    padding: 20px;
+}
+
+.search-box {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #514a9d;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.jobs {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.job-card {
+    background: white;
+    color: black;
+    width: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.job-card h3 {
+    margin-top: 0;
+}
+
+.job-card a {
+    color: #514a9d;
+}
+
